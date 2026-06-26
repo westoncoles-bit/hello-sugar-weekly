@@ -1,0 +1,7 @@
+{
+  "name": "hello-sugar-weekly-report",
+  "version": "2.0.0",
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
